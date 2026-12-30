@@ -1,1 +1,79 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>晓晓的第二个小站</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fdf6ec;color:#5b4a3f;font-family:"PingFang SC","Microsoft YaHei",sans-serif;text-align:center}main{padding:24px}h1{font-size:28px;margin:0 0 12px}p{margin:0;color:#8a7461}</style></head><body><main><h1>晓晓的第二个小站</h1><p>正在整理中，敬请期待。</p></main></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晓晓的第二个小站</title>
+<meta name="description" content="晓晓的 AI 生图作品，第二个小站">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    color: #5b4a3f;
+    background:
+      radial-gradient(ellipse 80% 40% at 15% 0%, rgba(255,205,170,.45), transparent 60%),
+      radial-gradient(ellipse 70% 40% at 90% 100%, rgba(190,220,200,.4), transparent 60%),
+      linear-gradient(160deg, #fdf6ec 0%, #fbeedd 55%, #f3ecdf 100%);
+    padding: 48px 20px 40px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  .mark { font-size: 13px; letter-spacing: .45em; color: #c08a5e; margin-bottom: 16px; }
+  h1 { font-size: clamp(32px, 7vw, 50px); font-weight: 700; letter-spacing: .06em; margin-bottom: 12px; }
+  .sub { font-size: 16px; color: #8a7461; }
+  .grid {
+    max-width: 1080px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px;
+  }
+  figure {
+    background: rgba(255,255,255,.65); border: 1px solid rgba(192,138,94,.25);
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 6px 24px rgba(150,110,70,.12);
+  }
+  figure img { width: 100%; display: block; aspect-ratio: 3/4; object-fit: cover; background: #f1e4d2; }
+  figcaption { padding: 14px 18px 16px; display: flex; justify-content: space-between; align-items: baseline; }
+  figcaption .t { font-size: 16px; font-weight: 600; }
+  figcaption .k { font-size: 12px; color: #b09a83; letter-spacing: .14em; }
+  a.zoom { display: block; cursor: zoom-in; }
+  footer { text-align: center; margin-top: 48px; font-size: 13px; color: #b09a83; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">AI IMAGE</div>
+  <h1>晓晓的第二个小站</h1>
+  <p class="sub">另一批 AI 生图作品，慢慢更新。</p>
+</header>
+<main class="grid">
+  <figure>
+    <a class="zoom" href="works/window-light.jpg"><img src="works/window-light.jpg" alt="窗边光影" loading="lazy"></a>
+    <figcaption><span class="t">窗边光影</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/seaside-breeze.jpg"><img src="works/seaside-breeze.jpg" alt="海边微风" loading="lazy"></a>
+    <figcaption><span class="t">海边微风</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/warm-lamp.jpg"><img src="works/warm-lamp.jpg" alt="暖灯下" loading="lazy"></a>
+    <figcaption><span class="t">暖灯下</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/umbrella.jpg"><img src="works/umbrella.jpg" alt="雨后小巷撑透明伞" loading="lazy"></a>
+    <figcaption><span class="t">雨后小巷撑透明伞</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/balcony.jpg"><img src="works/balcony.jpg" alt="阳台浇花" loading="lazy"></a>
+    <figcaption><span class="t">阳台浇花</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/tanghulu.jpg"><img src="works/tanghulu.jpg" alt="夜市糖葫芦" loading="lazy"></a>
+    <figcaption><span class="t">夜市糖葫芦</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+  <figure>
+    <a class="zoom" href="works/bookstore.jpg"><img src="works/bookstore.jpg" alt="书店翻书" loading="lazy"></a>
+    <figcaption><span class="t">书店翻书</span><span class="k">AI 生图</span></figcaption>
+  </figure>
+</main>
+<footer>yzxx.bbroot.com</footer>
+</body>
+</html>
